@@ -770,7 +770,7 @@
 ---
 
 ## 埼玉県
-総在庫数: **211** 件 / 稼働店舗数: **19** 店
+総在庫数: **210** 件 / 稼働店舗数: **19** 店
 
 ### 🏪 SUPER BAZAAR 大宮ステラタウン店 （在庫数: 28 点）
 
@@ -831,31 +831,6 @@
 | 20 | 1207 | 恋人よ | ¥26,400 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0010006823) |
 | 21 | 1248 | グレート・ムタ 引退記念Blu-ray BOX:GREAT MUTA FINAL "BYE-BYE"(Blu-ray Disc) | ¥26,400 円 定価より13,200円（33%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0019891380) |
 
-### 🏪 PLUS 大宮ラクーン店 （在庫数: 20 点）
-
-| No | 元リストNo | 商品タイトル | 価格 (中古) | 詳細リンク |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | 238 | 劇場版 名探偵コナン 20周年記念 Blu-ray BOX THE ANNIVERSARY COLLECTION vol.1 (1997-2006)(完全初回限定生産版)(Blu-ray Disc) | ¥48,400 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0018759002) |
-| 2 | 267 | 「夜会」DVD 全8巻 | ¥48,400 円 定価より17,050円（26%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0016869907) |
-| 3 | 285 | 劇場版 名探偵コナン 20周年記念 Blu-ray BOX THE ANNIVERSARY COLLECTION vol.2 (2007-2017)(完全初回限定生産版)(Blu-ray Disc) | ¥42,900 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0018759003) |
-| 4 | 314 | SLAM DUNK DVD-BOX 桜木花道「10」仕様 | ¥42,900 円 定価より53,900円（55%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001362981) |
-| 5 | 461 | 白い滑走路 DVD-BOX(2) | ¥38,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0001238471) |
-| 6 | 466 | ナニワ金融道 DVD-BOX(初回生産限定版) | ¥38,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0010663539) |
-| 7 | 568 | 風のハルカ 完全版 DVD-BOXⅡ | ¥35,200 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0015625199) |
-| 8 | 775 | バビル2世 DVD-BOX | ¥30,800 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0015646627) |
-| 9 | 852 | 新日本プロレス 全日本プロレス オフィシャルDVD GREAT MUTA大全集～神秘の毒霧伝説1990-2008～公式完全保存版DVD-BOX | ¥29,700 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016112108) |
-| 10 | 979 | SLAM DUNK DVD-BOX 三井寿「14」仕様 | ¥28,600 円 定価より68,200円（70%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001362904) |
-| 11 | 987 | サイボーグ009 モノクロ DVD BOX | ¥28,600 円 定価より2,200円（7%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010559556) |
-| 12 | 996 | 柔道一直線 DVD-BOX2 | ¥28,600 円 定価より4,400円（13%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0015205236) |
-| 13 | 997 | 風のハルカ 完全版 DVD-BOXI | ¥28,600 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0015399910) |
-| 14 | 1001 | サイボーグ009 1968 DVD-COLLECTION | ¥28,600 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016141523) |
-| 15 | 1037 | ウルトラセブン コレクターズBOX(初回生産限定) | ¥27,500 円 定価より22,660円（45%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001493401) |
-| 16 | 1038 | サインはV 3RD SET | ¥27,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0011082433) |
-| 17 | 1190 | BABYMETAL WORLD TOUR 2014 APOCALYPSE(THE ONE限定版)(Blu-ray Disc) | ¥26,400 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0018905715) |
-| 18 | 1248 | グレート・ムタ 引退記念Blu-ray BOX:GREAT MUTA FINAL "BYE-BYE"(Blu-ray Disc) | ¥26,400 円 定価より13,200円（33%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0019891380) |
-| 19 | 1272 | DVDウルトラマン コレクターズBOX | ¥25,300 円 定価より16,500円（39%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010457120) |
-| 20 | 1342 | 神風怪盗ジャンヌ DVD-BOX | ¥25,300 円 定価より24,860円（49%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010489691) |
-
 ### 🏪 戸田新曽店 （在庫数: 20 点）
 
 | No | 元リストNo | 商品タイトル | 価格 (中古) | 詳細リンク |
@@ -880,6 +855,30 @@
 | 18 | 1138 | 魔法少女にあこがれて 第1巻(完全数量限定版)(Blu-ray Disc) | ¥27,500 円 定価より12,100円（30%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0020199072) |
 | 19 | 1177 | 相棒 season7 ブルーレイBOX(Blu-ray Disc) | ¥26,400 円 定価より15,400円（36%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0017194250) |
 | 20 | 1378 | 相棒 season18 ブルーレイBOX(Blu-ray Disc) | ¥25,300 円 定価より16,500円（39%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0019499620) |
+
+### 🏪 PLUS 大宮ラクーン店 （在庫数: 19 点）
+
+| No | 元リストNo | 商品タイトル | 価格 (中古) | 詳細リンク |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | 238 | 劇場版 名探偵コナン 20周年記念 Blu-ray BOX THE ANNIVERSARY COLLECTION vol.1 (1997-2006)(完全初回限定生産版)(Blu-ray Disc) | ¥48,400 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0018759002) |
+| 2 | 267 | 「夜会」DVD 全8巻 | ¥48,400 円 定価より17,050円（26%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0016869907) |
+| 3 | 314 | SLAM DUNK DVD-BOX 桜木花道「10」仕様 | ¥42,900 円 定価より53,900円（55%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001362981) |
+| 4 | 461 | 白い滑走路 DVD-BOX(2) | ¥38,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0001238471) |
+| 5 | 466 | ナニワ金融道 DVD-BOX(初回生産限定版) | ¥38,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0010663539) |
+| 6 | 568 | 風のハルカ 完全版 DVD-BOXⅡ | ¥35,200 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0015625199) |
+| 7 | 775 | バビル2世 DVD-BOX | ¥30,800 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0015646627) |
+| 8 | 852 | 新日本プロレス 全日本プロレス オフィシャルDVD GREAT MUTA大全集～神秘の毒霧伝説1990-2008～公式完全保存版DVD-BOX | ¥29,700 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016112108) |
+| 9 | 979 | SLAM DUNK DVD-BOX 三井寿「14」仕様 | ¥28,600 円 定価より68,200円（70%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001362904) |
+| 10 | 987 | サイボーグ009 モノクロ DVD BOX | ¥28,600 円 定価より2,200円（7%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010559556) |
+| 11 | 996 | 柔道一直線 DVD-BOX2 | ¥28,600 円 定価より4,400円（13%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0015205236) |
+| 12 | 997 | 風のハルカ 完全版 DVD-BOXI | ¥28,600 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0015399910) |
+| 13 | 1001 | サイボーグ009 1968 DVD-COLLECTION | ¥28,600 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016141523) |
+| 14 | 1037 | ウルトラセブン コレクターズBOX(初回生産限定) | ¥27,500 円 定価より22,660円（45%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001493401) |
+| 15 | 1038 | サインはV 3RD SET | ¥27,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0011082433) |
+| 16 | 1190 | BABYMETAL WORLD TOUR 2014 APOCALYPSE(THE ONE限定版)(Blu-ray Disc) | ¥26,400 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0018905715) |
+| 17 | 1248 | グレート・ムタ 引退記念Blu-ray BOX:GREAT MUTA FINAL "BYE-BYE"(Blu-ray Disc) | ¥26,400 円 定価より13,200円（33%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0019891380) |
+| 18 | 1272 | DVDウルトラマン コレクターズBOX | ¥25,300 円 定価より16,500円（39%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010457120) |
+| 19 | 1342 | 神風怪盗ジャンヌ DVD-BOX | ¥25,300 円 定価より24,860円（49%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010489691) |
 
 ### 🏪 SUPER BAZAAR 17号鴻巣吹上店 （在庫数: 16 点）
 
@@ -1473,7 +1472,7 @@
 ---
 
 ## 東京都
-総在庫数: **478** 件 / 稼働店舗数: **50** 店
+総在庫数: **479** 件 / 稼働店舗数: **50** 店
 
 ### 🏪 池袋サンシャイン60通り店 （在庫数: 41 点）
 
@@ -2044,6 +2043,16 @@
 | 5 | 1152 | 熱血最強ゴウザウラー DVD-BOX | ¥26,400 円 定価より30,800円（53%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010450051) |
 | 6 | 1339 | 太陽にほえろ！ テキサス刑事編Ⅱ DVD-BOX | ¥25,300 円 定価より18,260円（41%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001463648) |
 
+### 🏪 246三軒茶屋店 （在庫数: 5 点）
+
+| No | 元リストNo | 商品タイトル | 価格 (中古) | 詳細リンク |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | 89 | 『新世紀エヴァンゲリオン』+『ヱヴァンゲリヲン新劇場版』+『シン・エヴァンゲリオン劇場版』Full Complete Blu-ray BOX(初回限定版)(24Blu-ray Disc+4K ULTRA HD[4枚]) | ¥71,500 円 定価より38,500円（35%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0020606122) |
+| 2 | 412 | ゾイド新世紀/ゼロ Blu-ray BOX(Blu-ray Disc) | ¥40,700 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0017107770) |
+| 3 | 1109 | THE TOUR OF MISIA BOX Blu-ray 15th Celebration(Blu-ray Disc) | ¥27,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016941963) |
+| 4 | 1275 | 太陽にほえろ！ テキサス刑事編Ⅰ DVD-BOX | ¥25,300 円 定価より19,360円（43%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001422624) |
+| 5 | 1320 | 蒼穹のファフナー EXODUS Blu-ray BOX(初回限定版)(Blu-ray Disc) | ¥25,300 円 定価より16,500円（39%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0018960839) |
+
 ### 🏪 PLUS 大蔵多摩堤通り店 （在庫数: 5 点）
 
 | No | 元リストNo | 商品タイトル | 価格 (中古) | 詳細リンク |
@@ -2113,15 +2122,6 @@
 | 3 | 675 | 誰にも言えない DVD-BOX | ¥33,000 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016731614) |
 | 4 | 846 | 地獄先生ぬ～べ～ コンプリートDVD-BOX VOL.2 | ¥29,700 円 定価より2,200円（6%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0010752599) |
 | 5 | 898 | 落語研究会 柳家小三治大全 下 | ¥29,700 円 定価より12,100円（28%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0017047766) |
-
-### 🏪 246三軒茶屋店 （在庫数: 4 点）
-
-| No | 元リストNo | 商品タイトル | 価格 (中古) | 詳細リンク |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | 412 | ゾイド新世紀/ゼロ Blu-ray BOX(Blu-ray Disc) | ¥40,700 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0017107770) |
-| 2 | 1109 | THE TOUR OF MISIA BOX Blu-ray 15th Celebration(Blu-ray Disc) | ¥27,500 円 | [詳細ページ](https://shopping.bookoff.co.jp/used/0016941963) |
-| 3 | 1275 | 太陽にほえろ！ テキサス刑事編Ⅰ DVD-BOX | ¥25,300 円 定価より19,360円（43%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0001422624) |
-| 4 | 1320 | 蒼穹のファフナー EXODUS Blu-ray BOX(初回限定版)(Blu-ray Disc) | ¥25,300 円 定価より16,500円（39%）おトク | [詳細ページ](https://shopping.bookoff.co.jp/used/0018960839) |
 
 ### 🏪 大泉学園駅前店 （在庫数: 4 点）
 

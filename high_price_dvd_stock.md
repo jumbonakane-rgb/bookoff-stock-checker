@@ -1,6 +1,6 @@
 # アニメDVD・Blu-ray 高額商品在庫リスト（25,000円以上）
 
-データ取得日時: 2026-12-23 11:40:35 (JST)  
+データ取得日時: 2026-12-23 12:47:55 (JST)  
 対象件数: 1396 件
 
 | No | 商品タイトル | 価格 (中古) | 店舗在庫状況 | 詳細リンク |
@@ -93,7 +93,7 @@
 | 86 | ゾイドジェネシス Blu-ray BOX(初回生産限定版)(Blu-ray Disc) | ¥71,500 円 | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0017297714) |
 | 87 | TVシリーズ めぞん一刻 Blu-ray SET＜スペシャルプライス版＞(Blu-ray Disc) | ¥71,500 円 | 入荷店舗: 1店<br>秋葉原駅前店 (東京都) | [詳細ページ](https://shopping.bookoff.co.jp/used/0018937980) |
 | 88 | SUPERNATURAL GIFTセット(62枚組Blu-ray Disc) | ¥71,500 円 定価より23,500円（24%）おトク | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0019613886) |
-| 89 | 『新世紀エヴァンゲリオン』+『ヱヴァンゲリヲン新劇場版』+『シン・エヴァンゲリオン劇場版』Full Complete Blu-ray BOX(初回限定版)(24Blu-ray Disc+4K ULTRA HD[4枚]) | ¥71,500 円 定価より38,500円（35%）おトク | 入荷店舗: 15店<br>三宮センター街店 (兵庫県)<br>SUPER BAZAAR 14号千葉幕張店 (千葉県)<br>木更津太田店 (千葉県)<br>SUPER BAZAAR 松戸駅東口店 (千葉県)<br>本川越店 (埼玉県)<br>4号せんげん台店 (埼玉県)<br>倉敷笹沖店 (岡山県)<br>滋賀水口店 (滋賀県)<br>SUPER BAZAAR 川崎モアーズ店 (神奈川県)<br>横浜朝比奈店 (神奈川県)<br>PLUS 藤沢大庭店 (神奈川県)<br>7号秋田土崎店 (秋田県)<br>PLUS ドン・キホーテ秋田店 (秋田県)<br>秋田広面店 (秋田県)<br>SUPER BAZAAR 407号太田飯塚店 (群馬県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0020606122) |
+| 89 | 『新世紀エヴァンゲリオン』+『ヱヴァンゲリヲン新劇場版』+『シン・エヴァンゲリオン劇場版』Full Complete Blu-ray BOX(初回限定版)(24Blu-ray Disc+4K ULTRA HD[4枚]) | ¥71,500 円 定価より38,500円（35%）おトク | 入荷店舗: 16店<br>三宮センター街店 (兵庫県)<br>SUPER BAZAAR 14号千葉幕張店 (千葉県)<br>木更津太田店 (千葉県)<br>SUPER BAZAAR 松戸駅東口店 (千葉県)<br>本川越店 (埼玉県)<br>4号せんげん台店 (埼玉県)<br>倉敷笹沖店 (岡山県)<br>246三軒茶屋店 (東京都)<br>滋賀水口店 (滋賀県)<br>SUPER BAZAAR 川崎モアーズ店 (神奈川県)<br>横浜朝比奈店 (神奈川県)<br>PLUS 藤沢大庭店 (神奈川県)<br>7号秋田土崎店 (秋田県)<br>PLUS ドン・キホーテ秋田店 (秋田県)<br>秋田広面店 (秋田県)<br>SUPER BAZAAR 407号太田飯塚店 (群馬県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0020606122) |
 | 90 | 冬の運動会 | ¥66,000 円 | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0001234428) |
 | 91 | ちいさなマディケンとリサベット DVD-BOX | ¥66,000 円 | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0015628539) |
 | 92 | 太陽にほえろ！ 1984 DVD-BOX | ¥66,000 円 定価より15,480円（18%）おトク | 入荷店舗: 3店<br>名古屋平針店(本・ソフト館) (愛知県)<br>秋葉原駅前店 (東京都)<br>熊本田崎店 (熊本県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0016956725) |
@@ -289,7 +289,7 @@
 | 282 | ルパン三世 テレビスペシャル LUPIN THE BOX～TVスペシャルBDコレクション～(Blu-ray Disc) | ¥42,900 円 定価より49,500円（53%）おトク | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0016296433) |
 | 283 | オーバーマン キングゲイナー BDメモリアルBOX(Blu-ray Disc) | ¥42,900 円 | 入荷店舗: 1店<br>門真古川橋店 (大阪府) | [詳細ページ](https://shopping.bookoff.co.jp/used/0016929825) |
 | 284 | ケイゾク コンプリートボックス(Blu-ray Disc) | ¥42,900 円 | 入荷店舗: 4店<br>SUPER BAZAAR 松戸駅東口店 (千葉県)<br>7号酒田店 (山形県)<br>岡山東古松店 (岡山県)<br>SUPER BAZAAR Luz湘南辻堂店 (神奈川県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0017011911) |
-| 285 | 劇場版 名探偵コナン 20周年記念 Blu-ray BOX THE ANNIVERSARY COLLECTION vol.2 (2007-2017)(完全初回限定生産版)(Blu-ray Disc) | ¥42,900 円 | 入荷店舗: 6店<br>京都山科西野店 (京都府)<br>PLUS 大宮ラクーン店 (埼玉県)<br>PLUS 徳島沖浜店 (徳島県)<br>名古屋平針店(本・ソフト館) (愛知県)<br>PLUS 新宿駅西口店 (東京都)<br>SUPER BAZAAR 17号前橋リリカ店 (群馬県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0018759003) |
+| 285 | 劇場版 名探偵コナン 20周年記念 Blu-ray BOX THE ANNIVERSARY COLLECTION vol.2 (2007-2017)(完全初回限定生産版)(Blu-ray Disc) | ¥42,900 円 | 入荷店舗: 5店<br>京都山科西野店 (京都府)<br>PLUS 徳島沖浜店 (徳島県)<br>名古屋平針店(本・ソフト館) (愛知県)<br>PLUS 新宿駅西口店 (東京都)<br>SUPER BAZAAR 17号前橋リリカ店 (群馬県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0018759003) |
 | 286 | DORAEMON THE MOVIE BOX 1980-2004+TWO(スタンダード版) | ¥42,900 円 定価より16,500円（27%）おトク | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0016853053) |
 | 287 | 宇宙大帝ゴッドシグマ コンプリートDVD | ¥42,900 円 定価より1,100円（2%）おトク | 在庫なし (入荷店舗: 0店) | [詳細ページ](https://shopping.bookoff.co.jp/used/0016491365) |
 | 288 | ジブリがいっぱい 監督もいっぱい コレクション(Blu-ray Disc) | ¥42,900 円 定価より12,100円（22%）おトク | 入荷店舗: 2店<br>函館昭和店 (北海道)<br>熊本北部店 (熊本県) | [詳細ページ](https://shopping.bookoff.co.jp/used/0019754675) |
