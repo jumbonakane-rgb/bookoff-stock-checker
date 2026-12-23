@@ -60,8 +60,8 @@ STORE_DETAIL_URL_PATTERN = re.compile(
 )
 SEARCH_EMPTY_MESSAGE = "ご指定いただいた検索条件に該当する商品が見つかりませんでした"
 
+# 固定の Chrome 120 表記では検索・詳細とも HTTP 503 になるため、requests の標準値を使う。
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Accept-Language": "ja,en-US;q=0.8,en;q=0.6",
     "Cache-Control": "no-cache, no-store, max-age=0",
     "Pragma": "no-cache",
