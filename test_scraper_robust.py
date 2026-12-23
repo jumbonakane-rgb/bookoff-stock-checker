@@ -1,5 +1,6 @@
 import unittest
 from collections import Counter
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import scraper_robust as scraper
@@ -327,15 +328,73 @@ class StoreStockParsingTests(unittest.TestCase):
 
         fake_session = FakeSession()
         with (
-            patch.object(scraper.requests, "Session", return_value=fake_session),
+            patch.object(scraper, "new_session", return_value=fake_session),
             patch.object(scraper.time, "sleep"),
-            patch.object(scraper.random, "uniform", return_value=0),
         ):
             result = scraper.fetch_store_stock(PRODUCT_URL, PRODUCT_TITLE, max_retries=1)
 
         self.assertEqual(result["stock_status"], scraper.STATUS_NO_STOCK)
         self.assertEqual(fake_session.detail_requests, 2)
         self.assertEqual(fake_session.posted[0][0], scraper.AGE_VERIFICATION_URL)
+
+
+class RequestPacingTests(unittest.TestCase):
+    def test_sessions_share_spacing_and_pause_after_throttling(self):
+        pacer = scraper.RequestPacer()
+        responses = [
+            SimpleNamespace(status_code=200, headers={}),
+            SimpleNamespace(status_code=429, headers={"Retry-After": "45"}),
+            SimpleNamespace(status_code=202, headers={}),
+            SimpleNamespace(status_code=503, headers={}),
+            SimpleNamespace(status_code=200, headers={}),
+        ]
+        with (
+            scraper.new_session(pacer) as search,
+            scraper.new_session(pacer) as detail,
+            patch.object(scraper.time, "monotonic", side_effect=[
+                0, 0, 1.25, 2, 3, 47, 48, 49, 108, 109, 110, 129,
+            ]),
+            patch.object(scraper.time, "sleep") as sleep,
+            patch.object(scraper.requests.adapters.HTTPAdapter, "send", side_effect=responses),
+        ):
+            for session in (search, detail, search, detail, search):
+                session.get_adapter(PRODUCT_URL).send(None)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1.25, 44, 59, 19])
+
+    def test_cooldown_extended_while_waiting(self):
+        pacer = scraper.RequestPacer()
+        with (
+            patch.object(scraper.time, "monotonic", side_effect=[0, 0, 1, 1.25, 21]),
+            patch.object(scraper.time, "sleep") as sleep,
+        ):
+            response = SimpleNamespace(status_code=503, headers={})
+            sleep.side_effect = lambda _: pacer.observe(response) if sleep.call_count == 1 else None
+            pacer.wait()
+            pacer.wait()
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1.25, 19.75])
+
+    def test_missing_heading_retried_and_never_published_if_still_missing(self):
+        page = {
+            "status": "ok", "raw_item_count": 1, "total_count": 1,
+            "products": [{"detail_url": PRODUCT_URL, "price_val": 25500, "title": PRODUCT_TITLE}],
+        }
+        missing = scraper.stock_result(scraper.STATUS_IDENTITY_MISMATCH, reason=scraper.MISSING_HEADING)
+        with (
+            patch.object(scraper, "PRICE_RANGES", ["25000-26000"]),
+            patch.object(scraper, "fetch_search_page_with_retry", return_value=page),
+            patch.object(scraper, "load_previous_snapshot_stats", return_value=(0, Counter())),
+            patch.object(scraper, "validate_collection", return_value=[]),
+            patch.object(scraper, "fetch_store_stock", return_value=missing) as fetch,
+            patch.object(scraper, "output_md") as save,
+            patch.object(scraper.time, "sleep"),
+            patch.object(scraper, "MAX_UNVERIFIED_RATIO", 1),
+        ):
+            self.assertEqual(scraper.main(), 1)
+            self.assertEqual(fetch.call_count, 2)
+            save.assert_not_called()
+            fetch.side_effect = [missing, scraper.stock_result(scraper.STATUS_NO_STOCK)]
+            self.assertEqual(scraper.main(), 0)
+            save.assert_called_once()
 
 
 class SearchAndOutputSafetyTests(unittest.TestCase):

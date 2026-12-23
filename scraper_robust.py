@@ -1,6 +1,6 @@
 import json
-import random
 import re
+import threading
 import time
 import os
 import sys
@@ -8,6 +8,8 @@ import tempfile
 import unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from contextlib import ExitStack, nullcontext
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -54,6 +56,9 @@ MIN_ABSOLUTE_PRODUCT_COUNT = 100
 MIN_PREVIOUS_COUNT_RATIO = 0.90
 MIN_PREVIOUS_RANGE_RATIO = 0.80
 MAX_UNVERIFIED_RATIO = 0.05
+MAX_WORKERS = 2
+REQUEST_INTERVAL = 1.25
+MISSING_HEADING = "商品ページの見出しが見つかりません"
 
 STORE_DETAIL_URL_PATTERN = re.compile(
     r"^https://www\.bookoff\.co\.jp/shop/shop\d+\.html(?:[?#].*)?$"
@@ -66,6 +71,61 @@ HEADERS = {
     "Cache-Control": "no-cache, no-store, max-age=0",
     "Pragma": "no-cache",
 }
+
+class RequestPacer:
+    """検索・商品詳細・再試行の全通信で、次の送信可能時刻を共有する。"""
+
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.next_request = 0.0
+
+    def wait(self):
+        while True:
+            with self.lock:
+                now = time.monotonic()
+                delay = self.next_request - now
+                if delay <= 0:
+                    self.next_request = now + REQUEST_INTERVAL
+                    return
+            # 待機中に他の通信で制限がかかった場合は、延長された期限を再確認する。
+            time.sleep(delay)
+
+    def observe(self, response):
+        minimum = {202: 60, 429: 20, 503: 20}.get(response.status_code)
+        if not minimum:
+            return
+        value = response.headers.get("Retry-After", "").strip()
+        delay = minimum
+        if value.isdecimal():
+            delay = max(delay, int(value))
+        elif value:
+            try:
+                delay = max(delay, parsedate_to_datetime(value).timestamp() - time.time())
+            except (ValueError, TypeError, OverflowError, OSError):
+                pass
+        with self.lock:
+            self.next_request = max(self.next_request, time.monotonic() + delay)
+        print(f"  HTTP {response.status_code}: 全体の通信を{delay:.0f}秒待機します。")
+
+
+class PacedAdapter(requests.adapters.HTTPAdapter):
+    def __init__(self, pacer):
+        super().__init__()
+        self.pacer = pacer
+
+    def send(self, request, **kwargs):
+        self.pacer.wait()
+        response = super().send(request, **kwargs)
+        self.pacer.observe(response)
+        return response
+
+
+def new_session(pacer):
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    session.mount("https://", PacedAdapter(pacer))
+    return session
+
 
 def parse_price(price_str):
     nums = re.findall(r'\d+', price_str.replace(',', ''))
@@ -190,7 +250,7 @@ def parse_store_stock_html(html, detail_url, expected_title):
     if target_id and item_id_from_url(canonical_url) != target_id:
         identity_errors.append("canonical URLの商品IDが一致しません")
     if not page_title:
-        identity_errors.append("商品ページの見出しが見つかりません")
+        identity_errors.append(MISSING_HEADING)
     if expected_title and normalize_text(page_title) != normalize_text(expected_title):
         identity_errors.append("検索結果と商品ページの商品名が一致しません")
     if product:
@@ -298,7 +358,7 @@ def parse_store_stock_html(html, detail_url, expected_title):
     )
 
 
-def fetch_store_stock(detail_url, expected_title, max_retries=4):
+def fetch_store_stock(detail_url, expected_title, max_retries=4, *, session=None):
     """詳細ページを取得し、照合済みの店舗情報と状態を返す。"""
     if not detail_url:
         return stock_result(STATUS_IDENTITY_MISMATCH, reason="商品URLがありません")
@@ -306,11 +366,9 @@ def fetch_store_stock(detail_url, expected_title, max_retries=4):
     last_parsed_result = None
     last_error = ""
     age_verification_completed = False
-    with requests.Session() as session:
-        session.headers.update(HEADERS)
+    with (nullcontext(session) if session is not None else new_session(RequestPacer())) as session:
         for attempt in range(1, max_retries + 1):
             try:
-                time.sleep(random.uniform(0.3, 1.0))
                 response = session.get(detail_url, timeout=20)
 
                 if response.status_code == 200:
@@ -436,12 +494,15 @@ def parse_search_products(html):
     }
 
 
-def fetch_search_page_with_retry(page, price_range, max_retries=5):
+def fetch_search_page_with_retry(page, price_range, max_retries=5, *, session=None):
+    if session is None:
+        with new_session(RequestPacer()) as session:
+            return fetch_search_page_with_retry(page, price_range, max_retries, session=session)
     search_url = SEARCH_URL_TEMPLATE.format(page=page, price_range=price_range)
 
     for attempt in range(1, max_retries + 1):
         try:
-            response = requests.get(search_url, headers=HEADERS, timeout=30)
+            response = session.get(search_url, timeout=30)
             if response.status_code == 200:
                 parsed = parse_search_products(response.text)
                 if parsed["raw_item_count"] > 0 and not parsed["parse_errors"] and parsed["total_count"] is not None:
@@ -548,6 +609,12 @@ def validate_collection(products, previous_count, previous_range_counts):
     return errors
 
 def main():
+    pacer = RequestPacer()
+    with new_session(pacer) as session:
+        return run_update(session, pacer)
+
+
+def run_update(session, pacer):
     print("=" * 60)
     print(" 高精度スクレイピング (商品ID・商品名・JAN・店舗情報照合付)")
     print(" 条件: 価格が25,000円以上")
@@ -563,7 +630,7 @@ def main():
         range_urls = set()
         while True:
             print(f"  Fetching price range {price_range}, page {page}...")
-            page_result = fetch_search_page_with_retry(page, price_range)
+            page_result = fetch_search_page_with_retry(page, price_range, session=session)
 
             if page_result["status"] == "error":
                 search_failures.append(f"価格帯{price_range} page {page}")
@@ -632,7 +699,6 @@ def main():
                 break
 
             page += 1
-            time.sleep(1.0)
 
         if search_failures:
             break
@@ -665,17 +731,24 @@ def main():
 
     total_products = len(collected_products)
     print(f"\n[Step 1 Completed] Total products to verify: {total_products} items.")
-    print("\n[Step 2] Fetching and validating store stock (Max 5 threads)...")
+    print(f"\n[Step 2] 店舗照合 (最大{MAX_WORKERS}件並行・通信間隔{REQUEST_INTERVAL}秒以上)")
 
-    max_workers = 5
     completed_count = 0
     start_time = time.time()
+    worker = threading.local()
 
     def process_item(item_index, product):
-        result = fetch_store_stock(product["detail_url"], product["title"])
+        result = fetch_store_stock(product["detail_url"], product["title"], session=worker.session)
         return item_index, result
 
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+    # 接続はスレッドごとに再利用し、セッションを複数スレッドで同時に使わない。
+    with ExitStack() as stack:
+        sessions = iter([stack.enter_context(new_session(pacer)) for _ in range(MAX_WORKERS)])
+
+        def init_worker():
+            worker.session = next(sessions)
+
+        executor = stack.enter_context(ThreadPoolExecutor(max_workers=MAX_WORKERS, initializer=init_worker))
         futures = {
             executor.submit(process_item, index, product): index
             for index, product in enumerate(collected_products)
@@ -704,7 +777,7 @@ def main():
     failed_indexes = [
         index
         for index, product in enumerate(collected_products)
-        if product["stock_status"] == STATUS_FETCH_ERROR
+        if product["stock_status"] == STATUS_FETCH_ERROR or MISSING_HEADING in product["status_reason"]
     ]
     if failed_indexes:
         print(
@@ -718,16 +791,20 @@ def main():
                 product["detail_url"],
                 product["title"],
                 max_retries=6,
+                session=session,
             )
             product.update(result)
             print(
                 f"  Retry progress: {retry_number}/{len(failed_indexes)} "
                 f"-> {result['stock_status']}"
             )
-            time.sleep(1.0)
 
         status_counts = Counter(product["stock_status"] for product in collected_products)
         print(f"  Status summary after retry: {dict(status_counts)}")
+
+    if any(MISSING_HEADING in product["status_reason"] for product in collected_products):
+        print("[SAFETY STOP] 商品見出しの取得が不完全なため、以前のデータを保持します。")
+        return 1
 
     fetch_error_count = status_counts[STATUS_FETCH_ERROR]
     if fetch_error_count:
